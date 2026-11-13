@@ -1,6 +1,6 @@
 Welcome to the World-Web-Browser wiki!
 
-Newest spec (not yet implemented): [Fiction-Web-Spec-v1.4.pdf](https://github.com/user-attachments/files/34819720/Fiction-Web-Spec-v1.4.pdf) (fiction web is more fitting name)
+Newest spec (not yet implemented): [Fiction-Web-Spec-v1.4.pdf](https://github.com/user-attachments/files/34819720/Fiction-Web-Spec-v1.4.pdf) (fiction web is a more fitting name)
 
 Older versions:
 
