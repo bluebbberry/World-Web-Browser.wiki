@@ -1,2 +1,4 @@
 Welcome to the World-Web-Browser wiki!
 [WW_Technical_Specification_v1_3.pdf](https://github.com/user-attachments/files/26661587/WW_Technical_Specification_v1_3.pdf)
+
+[Fiction-Web-Spec-v1.4.pdf](https://github.com/user-attachments/files/34819720/Fiction-Web-Spec-v1.4.pdf) (fiction web is more fitting name).
